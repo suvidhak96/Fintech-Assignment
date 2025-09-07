@@ -1,0 +1,513 @@
+/* Main Content */
+.main-content {
+  padding: 0;
+  margin-top: 10px;
+}
+
+/* Welcome Section */
+.welcome-section {
+  border-radius: 18px;
+  background: linear-gradient(to bottom, #005ebe, #0d8fd9);
+  color: white;
+  padding: 10px 20px;
+  margin: auto;
+  width: 90%;
+}
+
+.top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.top-row h1 {
+  font-size: 12px;
+  font-weight: 500;
+  opacity: 0.9;
+  margin: 0;
+  border: 1px solid blue;
+  padding: 5px;
+  background-color: #b6ecff14;
+  border-radius: 15px;
+}
+
+.welcome-content h2 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.highlight {
+  color: #fbbf24;
+  font-weight: 500;
+}
+
+.search-container {
+  margin: 0;
+}
+
+.search-box {
+  position: relative;
+  width: 450px;
+}
+
+.search-input {
+  width: 380px;
+  padding: 12px 16px 12px 44px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  background-color: white;
+  color: #333;
+}
+
+.search-input::placeholder {
+  color: #9ca3af;
+}
+
+.search-icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #9ca3af;
+}
+.selection-section {
+  background-color: white;
+  border-radius: 10px;
+}
+.product-selection {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  align-items: start;
+}
+
+.browse-section {
+  border-radius: 12px;
+  padding: 8px;
+  color: black;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.product-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+.product-buttons.three-items {
+  display: flex;
+  gap: 12px;
+}
+.product-buttons.three-items .product-btn {
+  flex: 1;
+}
+.product-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border: 2px solid #37a0e8;
+  border-radius: 8px;
+  background-color: white;
+  color: black;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.product-btn.active {
+  background: linear-gradient(to right, #37a0e8 0%, #215fd8 100%);
+  color: white;
+}
+
+.dropdown-container {
+  margin-bottom: 20px;
+}
+
+.product-dropdown {
+  width: 100%;
+  padding: 8px 16px;
+  border-radius: 8px;
+  background-color: transparent;
+  color: black;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.product-dropdown option {
+  background-color: #1e40af;
+  color: white;
+}
+
+.continue-btn {
+  padding: 8px 14px;
+  background-color: #005eac;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  width: 400px;
+  margin-left: 10px;
+}
+
+.continue-btn:hover {
+  background-color: #1d4ed8;
+}
+
+.recently-pitched {
+  margin-top: 10px;
+  background-color: #f0f7ff;
+  border-radius: 12px;
+  padding: 15px;
+}
+
+.section-header-right {
+  color: #005ebe;
+}
+
+.product-cards {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 5px;
+}
+
+.product-card {
+  flex: 1;
+  max-width: 140px;
+  background-color: white;
+  border-radius: 8px;
+  padding: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 6px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.product-logo {
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-logo img {
+  max-height: 100%;
+  max-width: 100%;
+}
+
+.product-type {
+  font-size: 12px;
+  color: #005eac;
+  background-color: #f0f7ff;
+  border-radius: 10px;
+  padding: 2px 4px;
+}
+
+.generate-quote-btn {
+  padding: 4px 10px;
+  background-color: transparent;
+  color: #3b82f6;
+  border: 1px solid #3b82f6;
+  border-radius: 20px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.generate-quote-btn:hover {
+  background-color: #3b82f6;
+  color: white;
+}
+.bottom-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: -13px;
+}
+.smart-suggest {
+  width: 50%;
+  padding: 0 20px 24px;
+}
+
+.smart-suggest-content {
+  background-color: #d97706;
+  border-radius: 12px;
+  padding: 5px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.smart-suggest-content:hover {
+  transform: translateY(-2px);
+}
+
+.smart-suggest-text h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.smart-suggest-text p {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* Recent Quotes Section */
+.recent-quotes {
+  border-radius: 18px;
+  background: white;
+  color: white;
+  padding: 4px 20px;
+  margin: 15px auto;
+  width: 90%;
+}
+
+.section-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.section-title h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.view-all {
+  color: #3b82f6;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.view-all:hover {
+  text-decoration: underline;
+}
+
+.quotes-grid {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+}
+
+.quote-card {
+  flex: 0 0 auto;
+  min-width: 160px;
+  background-color: white;
+  border-radius: 12px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: 1px solid #e5e7eb;
+}
+
+.quote-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.quote-header {
+  display: grid;
+  grid-template-columns: 40px 1fr;
+  gap: 2px;
+  align-items: center;
+}
+.user-avatar img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+}
+.quote-user-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.quote-user-name {
+  font-weight: 600;
+  font-size: 12px;
+  color: #1f2937;
+}
+
+.quote-user-id {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.quote-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.quote-count {
+  font-size: 10px;
+  font-weight: 600;
+  color: #3b82f6;
+  background-color: #eff6ff;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.quote-arrow {
+  color: #9ca3af;
+}
+
+/* Info Corner Section */
+.info-corner {
+  border-radius: 18px;
+  background: white;
+  color: white;
+  padding: 0px 20px;
+  margin: 15px auto;
+  width: 90%;
+}
+
+.info-corner h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 10px;
+}
+
+.info-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.info-card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: 1px solid #e5e7eb;
+}
+
+.info-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.info-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.info-icon.products {
+  background-color: #fff7ed;
+}
+
+.info-icon.reports {
+  background-color: #fef2f2;
+}
+
+.info-content {
+  flex: 1;
+}
+
+.info-content h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.info-content p {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.info-arrow {
+  color: #9ca3af;
+  flex-shrink: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    max-width: 100%;
+  }
+
+  .product-selection {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .quotes-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .info-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .welcome-text h2 {
+    font-size: 20px;
+  }
+
+  .smart-suggest-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .welcome-section {
+    padding: 24px 16px;
+  }
+
+  .recent-quotes,
+  .info-corner {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .header {
+    padding: 12px 16px;
+  }
+
+  .browse-section,
+  .recently-pitched {
+    padding: 20px;
+  }
+
+  .quote-card,
+  .info-card {
+    padding: 16px;
+  }
+}
